@@ -1,0 +1,277 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "on-secondary-fixed": "#1b1c1c",
+                            "on-error-container": "#93000a",
+                            "surface-bright": "#fbf9f8",
+                            "tertiary": "#2b2d2d",
+                            "on-tertiary-container": "#afafb0",
+                            "inverse-on-surface": "#f2f0f0",
+                            "surface-tint": "#b52619",
+                            "tertiary-fixed": "#e2e2e2",
+                            "on-secondary-container": "#656464",
+                            "primary-container": "#8b0000",
+                            "outline-variant": "#e3beb8",
+                            "on-tertiary": "#ffffff",
+                            "inverse-surface": "#303031",
+                            "on-secondary": "#ffffff",
+                            "primary-fixed-dim": "#ffb4a8",
+                            "primary-fixed": "#ffdad4",
+                            "surface": "#fbf9f8",
+                            "on-tertiary-fixed": "#1a1c1c",
+                            "secondary": "#5f5e5e",
+                            "on-error": "#ffffff",
+                            "surface-container-low": "#f5f3f3",
+                            "secondary-fixed-dim": "#c8c6c6",
+                            "inverse-primary": "#ffb4a8",
+                            "on-surface": "#1b1c1c",
+                            "on-primary-fixed-variant": "#920703",
+                            "on-background": "#1b1c1c",
+                            "on-primary-container": "#ff907f",
+                            "tertiary-container": "#414343",
+                            "on-primary": "#ffffff",
+                            "surface-container-highest": "#e4e2e2",
+                            "error": "#ba1a1a",
+                            "on-secondary-fixed-variant": "#474747",
+                            "surface-variant": "#e4e2e2",
+                            "error-container": "#ffdad6",
+                            "background": "#fbf9f8",
+                            "outline": "#8e706b",
+                            "surface-dim": "#dbdad9",
+                            "on-surface-variant": "#5a403c",
+                            "surface-container": "#efeded",
+                            "on-tertiary-fixed-variant": "#454747",
+                            "secondary-container": "#e4e2e1",
+                            "surface-container-lowest": "#ffffff",
+                            "secondary-fixed": "#e4e2e1",
+                            "tertiary-fixed-dim": "#c6c6c7",
+                            "primary": "#610000",
+                            "surface-container-high": "#e9e8e7",
+                            "on-primary-fixed": "#410000"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "1rem",
+                            "lg": "2rem",
+                            "xl": "3rem",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "lg": "48px",
+                            "margin-mobile": "16px",
+                            "sm": "12px",
+                            "md": "24px",
+                            "xl": "80px",
+                            "xs": "4px",
+                            "gutter": "24px",
+                            "margin-desktop": "64px",
+                            "base": "8px",
+                            "container-max": "1200px"
+                        },
+                        "fontFamily": {
+                            "headline-lg": ["Hanken Grotesk"],
+                            "label-md": ["Hanken Grotesk"],
+                            "body-md": ["Hanken Grotesk"],
+                            "headline-lg-mobile": ["Hanken Grotesk"],
+                            "display-lg": ["Hanken Grotesk"],
+                            "body-lg": ["Hanken Grotesk"],
+                            "label-sm": ["Hanken Grotesk"],
+                            "headline-md": ["Hanken Grotesk"]
+                        },
+                        "fontSize": {
+                            "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                            "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                            "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                            "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                        }
+                    },
+                },
+            }
+        } catch (_e) {}
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden min-h-screen flex flex-col" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLsb7EDqhR1bac18K8FjMZnvCBVEDoXJ2LaFRnOFa8AlxYyNAqi05IGh7wXsj7EtM62rysNECDEoLNizQMl9jCi4AN8K5coj7mXg4J324Xt3tyzRlFPLwyEiqPuYXjCZf4_07uUY2CCbViXbufxJPvVTG8Npmir2IONClTyGKpKatIsNlT23rqKd1Q-qmFU4uFgs8tOQBB8XEEOURIrblbAEHgFSX8vv64HLQu7cqIBhb3zG6JSK0t90DlHU'); background-size: cover; background-position: center center; background-attachment: fixed; background-repeat: no-repeat;">
+<!-- Top Navigation -->
+<header class="bg-surface/80 backdrop-blur-md dark:bg-inverse-surface/80 border-b border-outline-variant dark:border-outline sticky top-0 w-full z-50">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-screen-2xl mx-auto">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">STEVE H. TAMPUS JR.</span>
+<nav class="hidden md:flex gap-8 items-center font-hanken-grotesk text-label-md font-label-md">
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Profile</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Experience</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Skills</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">References</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">Contact</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold transition-all active:scale-95 duration-200 hover:opacity-90">Download CV</button>
+</nav>
+</div>
+</header>
+<main class="w-full flex-grow">
+<!-- Split Screen Landing Hero -->
+<section class="min-h-[calc(100vh-80px)] flex flex-col lg:flex-row items-stretch">
+<!-- Left: Image Content -->
+<div class="lg:w-1/2 relative min-h-[400px] lg:min-h-0 bg-primary overflow-hidden">
+<img alt="Steve H. Tampus Jr. - Professional Portrait" class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZz-L42fEIdwwUkVpPu59U45pMoK-NA7iNZHiPTAxAqp0AUTAd1n9dh80-iyPUseDTamzYZw9SJujhn_THXVt9BLDZ1e88HY8bFxoiRvigh7TFSGS3GX_N_WerL3h2xAIUnono49QtVfreFuOdmUjBLRNXGTk_8vD2sctCGB9hViQGgRf0COREO6QQsrit5BjnSFxn6LXLECJJbuZR1ytJnwdx9bRIwVqQ5HQwBZlEAOiPZvJyrhdviy3ikhhaNM9PCIylse13A6YA">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-primary/30"></div>
+<div class="absolute bottom-12 left-12 right-12 text-white">
+<p class="font-label-sm text-label-sm uppercase tracking-widest mb-2 text-primary-fixed">Ready to Scale?</p>
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-4">Let's talk about your growth goals.</h1>
+<div class="flex items-center gap-4 text-primary-fixed">
+<span class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-surface-container-high flex items-center justify-center text-[10px] text-on-surface font-bold">JD</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-surface-container-high flex items-center justify-center text-[10px] text-on-surface font-bold">AM</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary bg-surface-container-high flex items-center justify-center text-[10px] text-on-surface font-bold">KT</div>
+</span>
+<p class="text-label-md">Trusted by 50+ sales leaders globally</p>
+</div>
+</div>
+</div>
+<!-- Right: Modern Minimal Form -->
+<div class="lg:w-1/2 bg-surface/60 backdrop-blur-xl p-8 md:p-16 lg:p-24 flex flex-col justify-center border-l border-outline-variant/30">
+<div class="max-w-xl mx-auto w-full">
+<div class="mb-10">
+<h2 class="text-display-lg text-primary mb-4">Let's Talk.</h2>
+<p class="text-body-lg text-on-surface-variant">Fill out the form below and I'll get back to you within 24 hours to schedule a strategy call.</p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-label-sm font-bold text-primary uppercase" for="name">Full Name</label>
+<input class="w-full bg-white/40 border-b-2 border-outline-variant py-4 px-2 focus:border-primary focus:ring-0 transition-all outline-none text-body-lg placeholder:text-on-surface-variant/40" id="name" placeholder="How should I address you?" type="text">
+</div>
+<div class="space-y-2">
+<label class="text-label-sm font-bold text-primary uppercase" for="email">Work Email</label>
+<input class="w-full bg-white/40 border-b-2 border-outline-variant py-4 px-2 focus:border-primary focus:ring-0 transition-all outline-none text-body-lg placeholder:text-on-surface-variant/40" id="email" placeholder="name@company.com" type="email">
+</div>
+<div class="space-y-2">
+<label class="text-label-sm font-bold text-primary uppercase" for="message">Your Goals</label>
+<textarea class="w-full bg-white/40 border-b-2 border-outline-variant py-4 px-2 focus:border-primary focus:ring-0 transition-all outline-none text-body-lg min-h-[120px] resize-none placeholder:text-on-surface-variant/40" id="message" placeholder="What campaign can I help you build?"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-full font-bold text-body-lg hover:shadow-xl hover:shadow-primary/30 transition-all active:scale-[0.98] flex items-center justify-center gap-3 group" type="submit">
+                        Send Message
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</form>
+<div class="mt-12 pt-8 border-t border-outline-variant/40 flex flex-wrap gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+<span class="text-label-md font-bold">steve.tampus1105@gmail.com</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="text-label-md font-bold">Naga, Cebu, PH</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- What to Expect Section -->
+<section class="bg-surface/90 backdrop-blur-md py-24 px-8 md:px-margin-desktop border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-headline-lg font-display-lg text-primary mb-4">What to Expect</h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto">My process is designed to be streamlined and results-focused from the very first interaction.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm p-8 rounded-lg border border-outline-variant hover:shadow-lg transition-all hover:-translate-y-1">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">mark_email_read</span>
+</div>
+<h3 class="text-headline-md mb-4 text-primary">1. Quick Response</h3>
+<p class="text-on-surface-variant">I personally review every inquiry and respond within 24 business hours to confirm receipt and ask any preliminary questions.</p>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm p-8 rounded-lg border border-outline-variant hover:shadow-lg transition-all hover:-translate-y-1">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">forum</span>
+</div>
+<h3 class="text-headline-md mb-4 text-primary">2. Strategy Call</h3>
+<p class="text-on-surface-variant">We'll hop on a 20-minute Zoom call to discuss your current sales bottlenecks and define what success looks like for your team.</p>
+</div>
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm p-8 rounded-lg border border-outline-variant hover:shadow-lg transition-all hover:-translate-y-1">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">rocket_launch</span>
+</div>
+<h3 class="text-headline-md mb-4 text-primary">3. Action Plan</h3>
+<p class="text-on-surface-variant">Following our call, I'll provide a tailored outbound strategy proposal or recruitment plan ready for immediate implementation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-surface-container-low/95 backdrop-blur-md py-24 px-8 md:px-margin-desktop border-t border-outline-variant/20">
+<div class="max-w-3xl mx-auto">
+<h2 class="text-headline-lg font-display-lg text-primary mb-12 text-center">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="group bg-surface-container-lowest/80 border border-outline-variant rounded-lg overflow-hidden">
+<summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-primary list-none">
+                        Do you work with international clients?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                        Yes, I specialize in helping B2B companies scale their outbound operations globally, with significant experience in the US, UK, and APAC markets.
+                    </div>
+</details>
+<details class="group bg-surface-container-lowest/80 border border-outline-variant rounded-lg overflow-hidden">
+<summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-primary list-none">
+                        What industries do you specialize in?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                        My primary expertise lies in SaaS, Fintech, and Professional Services where high-value, relationship-driven prospecting is essential.
+                    </div>
+</details>
+<details class="group bg-surface-container-lowest/80 border border-outline-variant rounded-lg overflow-hidden">
+<summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-primary list-none">
+                        How quickly can we start a project?
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant">
+                        Typically, once the action plan is approved, we can begin implementation within 5-7 business days depending on current availability.
+                    </div>
+</details>
+</div>
+</div>
+</section>
+<!-- Social Proof / Trust Footer -->
+<section class="py-20 bg-surface/90 backdrop-blur-md border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-8 text-center">
+<h3 class="text-label-sm font-bold text-secondary uppercase tracking-[0.2em] mb-12">Expertise recognized by</h3>
+<div class="flex flex-wrap justify-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+<span class="font-display-lg text-headline-md">Salesforce</span>
+<span class="font-display-lg text-headline-md">HubSpot</span>
+<span class="font-display-lg text-headline-md">Outreach.io</span>
+<span class="font-display-lg text-headline-md">Apollo</span>
+<span class="font-display-lg text-headline-md">LinkedIn</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest/95 dark:bg-tertiary w-full py-md backdrop-blur-md border-t border-outline-variant/30">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop gap-md max-w-screen-2xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<span class="text-label-md font-bold text-primary dark:text-primary-fixed-dim">S.H.T. JR.</span>
+<p class="font-hanken-grotesk text-label-sm font-label-sm text-on-surface-variant dark:text-on-tertiary-fixed-variant mt-1">© 2024 Steve H. Tampus Jr. All rights reserved.</p>
+</div>
+<div class="flex gap-8 font-hanken-grotesk text-label-sm font-label-sm">
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="https://www.linkedin.com/in/steve-tampus-jr-208227331/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+
+
+
+
+</body></html>
